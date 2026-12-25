@@ -1,4 +1,7 @@
 # Customer Churn Prediction & Retention Analytics
+🚀 **Live Project Demo:** [View Live Dashboard](https://nitish-customer-churn.streamlit.app/)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/kr04032005-collab/customer-churn-prediction)
 
 An end-to-end machine-learning portfolio project that estimates telecom customer churn risk using the public IBM Telco Customer Churn sample dataset.
 
